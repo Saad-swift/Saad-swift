@@ -1,16 +1,25 @@
 ## Hi there 👋
 
-<!--
-**Saad-swift/Saad-swift** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Mobile App Developer focused on React Native, Swift, APIs, and scalable product features.
 
-Here are some ideas to get you started:
+## Tech Stack
+- React Native
+- JavaScript / TypeScript
+- Swift
+- Swift UI
+- Xcode
+- REST APIs
+- Firebase
+- Git / GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured Work
+- Project 1 – short one-line impact
+- Project 2 – short one-line impact
+- Project 3 – short one-line impact
+
+## Currently Working On
+- Improving app architecture
+- Building polished production-ready features
+
+## Contact
+- Email: saadalise@gmail.com
